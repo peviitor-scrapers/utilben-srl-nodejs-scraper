@@ -14,7 +14,7 @@
 
 ## Current Job Listings (10)
 
-_Generated: 2026-12-16T01:59:14.872Z_
+_Generated: 2026-12-16T16:47:41.371Z_
 
 ### Reprezentant Vânzări Utilaje de Construcții – Zona Moldova
 
